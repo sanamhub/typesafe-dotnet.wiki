@@ -27,6 +27,7 @@ Console.WriteLine(response.GetChoice("category").Choice);
 
 ## Pages
 
+- [Configuration](Configuration)
 - [Public API](Public-API)
 - [README](https://github.com/sanamhub/typesafe-dotnet#readme)
 - [Changelog](https://github.com/sanamhub/typesafe-dotnet/blob/main/CHANGELOG.md)
